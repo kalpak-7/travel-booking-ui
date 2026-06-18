@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+*.lnk
+desktop.ini
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+
+# Node modules (if using later)
+node_modules/
+
+# Build output
+dist/
+build/

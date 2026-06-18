@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelHub - Luxury Travel Booking Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="navbar-brand">
+                <i class="fas fa-globe"></i>
+                <span>TravelHub</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-bg-overlay"></div>
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="data:video/mp4;base64,AAAAIGZ0eXBpc29tAAACAGlzb21pc2MsbXA0MiAAbm9kZXMtaW5mbyBjbGFzc0dBYWMAAgAAAAEBBAABAAAAAAAAA" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up">Explore the World</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="100">Discover unforgettable journeys and create memories that last a lifetime</p>
+            <a href="#search" class="hero-btn" data-aos="fade-up" data-aos-delay="200">
+                Start Your Adventure
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Premium Search Section -->
+    <section id="search" class="search-section">
+        <div class="search-container">
+            <h2 class="section-title" data-aos="fade-up">Find Your Perfect Getaway</h2>
+            <form class="premium-search-form" id="searchForm">
+                <div class="search-input-group">
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" id="destination" placeholder="Where to?" required>
+                    </div>
+                </div>
+                <div class="search-input-group">
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-calendar"></i>
+                        <input type="date" id="departure" required>
+                    </div>
+                </div>
+                <div class="search-input-group">
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-calendar-check"></i>
+                        <input type="date" id="return" required>
+                    </div>
+                </div>
+                <div class="search-input-group">
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-users"></i>
+                        <select id="passengers" required>
+                            <option value="">Passengers</option>
+                            <option value="1">1 Passenger</option>
+                            <option value="2">2 Passengers</option>
+                            <option value="3">3 Passengers</option>
+                            <option value="4">4 Passengers</option>
+                            <option value="5+">5+ Passengers</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="search-btn">
+                    <span>Search</span>
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Popular Destinations Section -->
+    <section id="destinations" class="destinations-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-subtitle">Handpicked locations around the globe</p>
+        </div>
+        <div class="destinations-grid" id="destinationsGrid">
+            <!-- Destinations will be dynamically generated here -->
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section" id="stats">
+        <div class="stats-container">
+            <div class="stat-card" data-aos="zoom-in">
+                <div class="stat-number" data-count="10000">0</div>
+                <div class="stat-label">Happy Travelers</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stat-number" data-count="500">0</div>
+                <div class="stat-label">Destinations</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stat-number" data-count="24">0</div>
+                <div class="stat-label">Support Hours</div>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stat-number" data-count="98">0</div>
+                <div class="stat-label">Satisfaction Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Limited Time Offers</h2>
+            <p class="section-subtitle">Exclusive deals on luxury destinations</p>
+        </div>
+        <div class="offers-grid" id="offersGrid">
+            <!-- Offers will be dynamically generated -->
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="why-choose-container">
+            <div class="why-choose-content" data-aos="fade-right">
+                <h2 class="section-title">Why Choose TravelHub?</h2>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>100% Secure Booking</h4>
+                            <p>Your payments are protected with industry-leading encryption</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>24/7 Customer Support</h4>
+                            <p>Our dedicated team is always ready to help you</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-redo"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Flexible Cancellation</h4>
+                            <p>Free cancellation up to 48 hours before travel</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h4>Best Price Guarantee</h4>
+                            <p>We'll beat any competitor's price by 10%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="why-choose-image" data-aos="fade-left">
+                <div class="image-placeholder">
+                    <i class="fas fa-globe"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Customer Reviews</h2>
+            <p class="section-subtitle">Real stories from our travelers</p>
+        </div>
+        <div class="reviews-grid" id="reviewsGrid">
+            <!-- Reviews will be dynamically generated -->
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Get answers to common questions</p>
+        </div>
+        <div class="faq-container" id="faqContainer">
+            <!-- FAQ items will be dynamically generated -->
+        </div>
+    </section>
+
+    <!-- Premium Booking Section -->
+    <section class="booking-section">
+        <div class="booking-container">
+            <div class="booking-wrapper" data-aos="fade-up">
+                <div class="booking-header">
+                    <h2 class="section-title">Complete Your Booking</h2>
+                    <p>Secure your dream vacation in just a few steps</p>
+                </div>
+                <form class="glass-form" id="bookingForm">
+                    <div class="form-columns">
+                        <div class="form-column">
+                            <div class="form-section">
+                                <h3>Personal Information</h3>
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" id="firstName" placeholder="John" required>
+                                    <span class="input-border"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" id="lastName" placeholder="Doe" required>
+                                    <span class="input-border"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email Address</label>
+                                    <input type="email" id="email" placeholder="john@example.com" required>
+                                    <span class="input-border"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" id="phone" placeholder="+1 (555) 123-4567" required>
+                                    <span class="input-border"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h3>Travel Details</h3>
+                                <div class="form-group">
+                                    <label>Destination</label>
+                                    <input type="text" id="destination2" placeholder="Enter destination" required>
+                                    <span class="input-border"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label>Departure Date</label>
+                                    <input type="date" id="departureDate" required>
+                                    <span class="input-border"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-column">
+                            <div class="form-section">
+                                <h3>Package Selection</h3>
+                                <div class="form-group">
+                                    <label>Package Type</label>
+                                    <select id="packageType" required>
+                                        <option value="">Select a package</option>
+                                        <option value="economy">Economy - $799</option>
+                                        <option value="standard">Standard - $1,199</option>
+                                        <option value="premium">Premium - $1,699</option>
+                                        <option value="luxury">Luxury - $2,499</option>
+                                    </select>
+                                    <span class="input-border"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h3>Additional Options</h3>
+                                <div class="checkbox-group">
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="insurance" value="insurance">
+                                        <span class="checkbox-custom"></span>
+                                        <span>Travel Insurance (+$99)</span>
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="transportation" value="transportation">
+                                        <span class="checkbox-custom"></span>
+                                        <span>Airport Transfer (+$50)</span>
+                                    </label>
+                                    <label class="checkbox-item">
+                                        <input type="checkbox" name="meals" value="meals">
+                                        <span class="checkbox-custom"></span>
+                                        <span>All-Inclusive Meals (+$150)</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-section">
+                                <h3>Payment Method</h3>
+                                <div class="radio-group">
+                                    <label class="radio-item">
+                                        <input type="radio" name="payment" value="credit" checked>
+                                        <span class="radio-custom"></span>
+                                        <span>Credit Card</span>
+                                    </label>
+                                    <label class="radio-item">
+                                        <input type="radio" name="payment" value="debit">
+                                        <span class="radio-custom"></span>
+                                        <span>Debit Card</span>
+                                    </label>
+                                    <label class="radio-item">
+                                        <input type="radio" name="payment" value="paypal">
+                                        <span class="radio-custom"></span>
+                                        <span>PayPal</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="booking-summary-premium">
+                        <div class="summary-header">
+                            <h4>Order Summary</h4>
+                        </div>
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span>Base Package:</span>
+                                <span id="packagePrice">$0</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Add-ons:</span>
+                                <span id="addonsPrice">$0</span>
+                            </div>
+                            <div class="summary-row discount">
+                                <span>Discount:</span>
+                                <span id="discountPrice">-$0</span>
+                            </div>
+                            <div class="summary-row total">
+                                <span>Total Amount:</span>
+                                <span id="totalPrice">$0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="premium-btn" id="submitBtn">
+                        <span class="btn-text">Complete Booking</span>
+                        <span class="btn-icon"><i class="fas fa-check"></i></span>
+                        <span class="btn-loader"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="premium-footer" id="contact">
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="newsletter-section">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to get special offers and travel tips</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+                <div class="footer-links-section">
+                    <div class="footer-links">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Press</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="contact-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +1-800-TRAVEL-1</p>
+                    <p><i class="fas fa-envelope"></i> support@travelhub.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Travel Ave, World City</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-container">
+                <div class="footer-text">
+                    <p>&copy; 2024 TravelHub. All rights reserved. | Built with <span class="heart">❤</span> for travelers</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Modal for Success -->
+    <div id="successModal" class="success-modal">
+        <div class="success-modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Booking Confirmed!</h2>
+            <p id="successMessage">Your booking has been confirmed successfully.</p>
+            <button onclick="closeSuccessModal()">Continue Exploring</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
